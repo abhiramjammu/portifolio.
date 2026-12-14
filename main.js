@@ -286,7 +286,7 @@ tiltPanels.forEach(panel => {
 // ─── HERO TYPING EFFECT ───
 const roleText = document.getElementById('roleText');
 if(roleText) {
-  const roles = ["Software Engineer", "Aspiring Data Analyst", "Creative Production Lead"];
+  const roles = ["Creative Production Lead", "AI Video Producer", "Video Editor & Motion Designer", "Software & Data"];
   let roleIndex = 0;
   let charIndex = 0;
   let isDeleting = false;
